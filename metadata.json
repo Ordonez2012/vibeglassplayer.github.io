@@ -1,0 +1,6 @@
+{
+  "name": "Reproductor de Música",
+  "description": "Un reproductor de música con un sofisticado diseño glassmorphic oscuro, visualizador de audio en tiempo real y soporte para carga de archivos locales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
